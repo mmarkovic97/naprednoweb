@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cars>
+    <car>
+        <id>1</id>
+        <name>BMW M3 Coupe</name>
+        <price>93000</price>
+        <fuel>Petrol</fuel>
+    </car>
+    <car>
+        <id>2</id>
+        <name>BMW i4 Gran Coupe</name>
+        <price>62000</price>
+        <fuel>Electric</fuel>
+    </car>
+    <car>
+        <id>3</id>
+        <name>BMW X5 M-Sport</name>
+        <price>81000</price>
+        <fuel>Petrol Mild Hybrid</fuel>
+    </car>
+</cars>
